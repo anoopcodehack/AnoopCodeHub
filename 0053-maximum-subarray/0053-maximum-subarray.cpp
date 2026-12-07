@@ -1,17 +1,19 @@
 class Solution {
 public:
     int maxSubArray(vector<int>& nums) {
-        int best_ending = nums[0];
-        int ans = nums[0];
+        int sum = 0;
+        int maxi = INT_MIN;
 
-        for(int i = 1; i < nums.size(); i++) {
-            int v1 = best_ending + nums[i];
-            int v2 = nums[i];
+        for(int i = 0; i < nums.size(); i++) {
+            sum += nums[i];
 
-            best_ending = max(v1, v2);
-            ans = max(ans, best_ending);
+            maxi = max(maxi, sum);
+
+            if(sum < 0) {
+                sum = 0;
+            }
         }
 
-        return ans;
+        return maxi;
     }
 };
