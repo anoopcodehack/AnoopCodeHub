@@ -1,17 +1,18 @@
 class Solution {
 public:
     int maxAbsoluteSum(vector<int>& nums) {
-        int curMax = 0, maxSum = 0;
-        int curMin = 0, minSum = 0;
+         int max_end = 0, max_sum = INT_MIN;
+        int min_end = 0, min_sum = INT_MAX;
 
-        for (int num : nums) {
-            curMax = max(num, curMax + num);
-            maxSum = max(maxSum, curMax);
+    for (int x : nums) {
+        max_end = max(x, max_end + x);
+        max_sum = max(max_sum, max_end);
 
-            curMin = min(num, curMin + num);
-            minSum = min(minSum, curMin);
-        }
+        min_end = min(x, min_end + x);
+        min_sum = min(min_sum, min_end);
+    }
 
-        return max(maxSum, -minSum);
+    return max(abs(max_sum), abs(min_sum));
+
     }
 };
