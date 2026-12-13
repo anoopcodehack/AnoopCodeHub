@@ -22,7 +22,6 @@ public:
                 int len=i-ind;
                 res=max(res,len);
             }
-
         }
        return res; 
     }
