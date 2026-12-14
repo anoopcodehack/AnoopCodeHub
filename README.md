@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0009-palindrome-number](https://github.com/anoopcodehack/LeetHub/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/anoopcodehack/LeetHub/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/anoopcodehack/LeetHub/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/anoopcodehack/LeetHub/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/anoopcodehack/LeetHub/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/anoopcodehack/LeetHub/tree/master/0231-power-of-two) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0045-jump-game-ii](https://github.com/anoopcodehack/LeetHub/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/anoopcodehack/LeetHub/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/anoopcodehack/LeetHub/tree/master/0055-jump-game) |
+| [0066-plus-one](https://github.com/anoopcodehack/LeetHub/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/anoopcodehack/LeetHub/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/anoopcodehack/LeetHub/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anoopcodehack/LeetHub/tree/master/0084-largest-rectangle-in-histogram) |
