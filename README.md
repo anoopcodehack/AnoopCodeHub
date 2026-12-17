@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0084-largest-rectangle-in-histogram](https://github.com/anoopcodehack/LeetHub/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anoopcodehack/LeetHub/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/anoopcodehack/LeetHub/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/anoopcodehack/LeetHub/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/anoopcodehack/LeetHub/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anoopcodehack/LeetHub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/anoopcodehack/LeetHub/tree/master/0162-find-peak-element) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/anoopcodehack/LeetHub/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/anoopcodehack/LeetHub/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anoopcodehack/LeetHub/tree/master/0268-missing-number) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/anoopcodehack/LeetHub/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
