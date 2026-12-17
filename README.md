@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/anoopcodehack/LeetHub/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1260-shift-2d-grid](https://github.com/anoopcodehack/LeetHub/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anoopcodehack/LeetHub/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1314-matrix-block-sum](https://github.com/anoopcodehack/LeetHub/tree/master/1314-matrix-block-sum) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/anoopcodehack/LeetHub/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/anoopcodehack/LeetHub/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anoopcodehack/LeetHub/tree/master/2097-valid-arrangement-of-pairs) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0724-find-pivot-index](https://github.com/anoopcodehack/LeetHub/tree/master/0724-find-pivot-index) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/anoopcodehack/LeetHub/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/anoopcodehack/LeetHub/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1314-matrix-block-sum](https://github.com/anoopcodehack/LeetHub/tree/master/1314-matrix-block-sum) |
 ## Stack
 |  |
 | ------- |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0200-number-of-islands](https://github.com/anoopcodehack/LeetHub/tree/master/0200-number-of-islands) |
 | [0867-transpose-matrix](https://github.com/anoopcodehack/LeetHub/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/anoopcodehack/LeetHub/tree/master/1260-shift-2d-grid) |
+| [1314-matrix-block-sum](https://github.com/anoopcodehack/LeetHub/tree/master/1314-matrix-block-sum) |
 ## Enumeration
 |  |
 | ------- |
