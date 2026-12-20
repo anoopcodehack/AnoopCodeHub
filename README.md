@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0013-roman-to-integer](https://github.com/anoopcodehack/LeetHub/tree/master/0013-roman-to-integer) |
 | [0076-minimum-window-substring](https://github.com/anoopcodehack/LeetHub/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/anoopcodehack/LeetHub/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/anoopcodehack/LeetHub/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anoopcodehack/LeetHub/tree/master/0349-intersection-of-two-arrays) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anoopcodehack/LeetHub/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anoopcodehack/LeetHub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/anoopcodehack/LeetHub/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anoopcodehack/LeetHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/anoopcodehack/LeetHub/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/anoopcodehack/LeetHub/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/anoopcodehack/LeetHub/tree/master/0209-minimum-size-subarray-sum) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0015-3sum](https://github.com/anoopcodehack/LeetHub/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/anoopcodehack/LeetHub/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/anoopcodehack/LeetHub/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anoopcodehack/LeetHub/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/anoopcodehack/LeetHub/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anoopcodehack/LeetHub/tree/master/0349-intersection-of-two-arrays) |
@@ -241,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/anoopcodehack/LeetHub/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anoopcodehack/LeetHub/tree/master/0215-kth-largest-element-in-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/anoopcodehack/LeetHub/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
@@ -367,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
 | [0992-subarrays-with-k-different-integers](https://github.com/anoopcodehack/LeetHub/tree/master/0992-subarrays-with-k-different-integers) |
 ## String Matching
 |  |
@@ -420,4 +425,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/anoopcodehack/LeetHub/tree/master/2097-valid-arrangement-of-pairs) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
