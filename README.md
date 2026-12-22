@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0525-contiguous-array](https://github.com/anoopcodehack/LeetHub/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/anoopcodehack/LeetHub/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/anoopcodehack/LeetHub/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/anoopcodehack/LeetHub/tree/master/0706-design-hashmap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/anoopcodehack/LeetHub/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/anoopcodehack/LeetHub/tree/master/0992-subarrays-with-k-different-integers) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/anoopcodehack/LeetHub/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0560-subarray-sum-equals-k](https://github.com/anoopcodehack/LeetHub/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anoopcodehack/LeetHub/tree/master/0628-maximum-product-of-three-numbers) |
 | [0705-design-hashset](https://github.com/anoopcodehack/LeetHub/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/anoopcodehack/LeetHub/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/anoopcodehack/LeetHub/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/anoopcodehack/LeetHub/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/anoopcodehack/LeetHub/tree/master/0735-asteroid-collision) |
@@ -408,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anoopcodehack/LeetHub/tree/master/0141-linked-list-cycle) |
 | [0705-design-hashset](https://github.com/anoopcodehack/LeetHub/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/anoopcodehack/LeetHub/tree/master/0706-design-hashmap) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -436,8 +439,10 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/anoopcodehack/LeetHub/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/anoopcodehack/LeetHub/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/anoopcodehack/LeetHub/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/anoopcodehack/LeetHub/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
