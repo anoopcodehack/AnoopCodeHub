@@ -4,17 +4,10 @@ public:
     bool isAnagram(string s, string t) {
         if (s.size() != t.size()) return false;
 
-        int cnt[26] = {};
+        sort(s.begin(), s.end());
+        sort(t.begin(), t.end());
 
-        for (int i = 0; i < s.size(); i++) {
-            cnt[s[i] - 'a']++;
-            cnt[t[i] - 'a']--;
-        }
-
-        for (int x : cnt) {
-            if (x != 0) return false;
-        }
-
-        return true;
+        return s == t;
     }
 };
+
