@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0076-minimum-window-substring](https://github.com/anoopcodehack/LeetHub/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/anoopcodehack/LeetHub/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/anoopcodehack/LeetHub/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anoopcodehack/LeetHub/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anoopcodehack/LeetHub/tree/master/0349-intersection-of-two-arrays) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anoopcodehack/LeetHub/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anoopcodehack/LeetHub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0076-minimum-window-substring](https://github.com/anoopcodehack/LeetHub/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/anoopcodehack/LeetHub/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/anoopcodehack/LeetHub/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/anoopcodehack/LeetHub/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/anoopcodehack/LeetHub/tree/master/0344-reverse-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anoopcodehack/LeetHub/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/anoopcodehack/LeetHub/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anoopcodehack/LeetHub/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/anoopcodehack/LeetHub/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anoopcodehack/LeetHub/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anoopcodehack/LeetHub/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anoopcodehack/LeetHub/tree/master/0628-maximum-product-of-three-numbers) |
