@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0076-minimum-window-substring](https://github.com/anoopcodehack/LeetHub/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/anoopcodehack/LeetHub/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/anoopcodehack/LeetHub/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/anoopcodehack/LeetHub/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/anoopcodehack/LeetHub/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anoopcodehack/LeetHub/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anoopcodehack/LeetHub/tree/master/0349-intersection-of-two-arrays) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0066-plus-one](https://github.com/anoopcodehack/LeetHub/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/anoopcodehack/LeetHub/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/anoopcodehack/LeetHub/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/anoopcodehack/LeetHub/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/anoopcodehack/LeetHub/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anoopcodehack/LeetHub/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/anoopcodehack/LeetHub/tree/master/0523-continuous-subarray-sum) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0141-linked-list-cycle](https://github.com/anoopcodehack/LeetHub/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anoopcodehack/LeetHub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/anoopcodehack/LeetHub/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/anoopcodehack/LeetHub/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/anoopcodehack/LeetHub/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/anoopcodehack/LeetHub/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/anoopcodehack/LeetHub/tree/master/0349-intersection-of-two-arrays) |
@@ -425,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anoopcodehack/LeetHub/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/anoopcodehack/LeetHub/tree/master/0202-happy-number) |
 ## Graph Theory
 |  |
 | ------- |
